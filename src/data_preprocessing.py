@@ -46,7 +46,7 @@ def data_preprocessing(df):
         numerical_col = X_train.select_dtypes(exclude='object').columns
         categorical_col = X_train.select_dtypes(include='object').columns
 
-        #numerical pipeline 
+        #step 6 : numerical pipeline 
 
         numerical_pipeline = Pipeline([('Imputation',KNNImputer()),  #It works on 
                                        ('scaling',MinMaxScaler())])
@@ -85,3 +85,15 @@ def data_preprocessing(df):
         logger.exception(f'Exception occurs {e}') 
     raise
 
+
+
+
+
+
+
+
+
+  
+        
+        
+        

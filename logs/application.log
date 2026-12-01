@@ -58,3 +58,180 @@ FileNotFoundError: [Errno 2] No such file or directory: 'C:\\CoalMine_Bearing_Pr
 2026-11-30 18:54:36 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train data shape : (35000, 24) | Transform Test data shape : (15000, 24)
 2026-11-30 18:54:37 | INFO     | src.data_preprocessing:data_preprocessing:76 | Before Resample y_train : (35000,) | After Resample y_train: (65760,)
 2026-11-30 18:54:37 | INFO     | src.data_preprocessing:data_preprocessing:79 | The Data Preprocessing Completed Successfully.....
+2026-12-01 18:11:26 | INFO     | src.data_ingestion:data_ingestion:7 | Data Ingestion Started........
+2026-12-01 18:11:26 | INFO     | src.data_ingestion:data_ingestion:22 | Data Ingestion Completed Successfully with (50000, 30)
+2026-12-01 18:11:26 | INFO     | src.data_ingestion:data_ingestion:23 | Dataset Coulumns ... Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-01 18:11:26 | INFO     | src.data_preprocessing:data_preprocessing:15 | The Data Preprocessing Started.....
+2026-12-01 18:11:26 | INFO     | src.data_preprocessing:data_preprocessing:20 | After Droping Duplicated values:(df.shape)
+2026-12-01 18:11:26 | INFO     | src.data_preprocessing:data_preprocessing:32 | Independent columns(X) : Index(['vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months'],
+      dtype='str')
+2026-12-01 18:11:26 | INFO     | src.data_preprocessing:data_preprocessing:33 | Target column(y) : failure_within_7_days
+2026-12-01 18:11:26 | INFO     | src.data_preprocessing:data_preprocessing:42 | Train data shape : (35000, 24) | Test data shape : (15000, 24)
+2026-12-01 18:11:26 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train data shape : (35000, 24) | Transform Test data shape : (15000, 24)
+2026-12-01 18:11:26 | INFO     | src.data_preprocessing:data_preprocessing:76 | Before Resample y_train : (35000,) | After Resample y_train: (65760,)
+2026-12-01 18:11:26 | INFO     | src.data_preprocessing:data_preprocessing:79 | The Data Preprocessing Completed Successfully.....
+2026-12-01 18:11:26 | ERROR    | src.model_build:model_build:29 | Error occured in model_build: cannot access local variable 'automl' where it is not associated with a value
+Traceback (most recent call last):
+  File "C:\CoalMine_Bearing_PredictionModeling\main.py", line 16, in <module>
+    main()
+  File "C:\CoalMine_Bearing_PredictionModeling\main.py", line 14, in main
+    automl = model_build(X_train_resample, y_train_resample)
+> File "C:\CoalMine_Bearing_PredictionModeling\src\model_build.py", line 14, in model_build
+    automl = automl()
+UnboundLocalError: cannot access local variable 'automl' where it is not associated with a value
+2026-12-01 18:16:26 | INFO     | src.data_ingestion:data_ingestion:7 | Data Ingestion Started........
+2026-12-01 18:16:26 | INFO     | src.data_ingestion:data_ingestion:22 | Data Ingestion Completed Successfully with (50000, 30)
+2026-12-01 18:16:26 | INFO     | src.data_ingestion:data_ingestion:23 | Dataset Coulumns ... Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-01 18:16:26 | INFO     | src.data_preprocessing:data_preprocessing:15 | The Data Preprocessing Started.....
+2026-12-01 18:16:26 | INFO     | src.data_preprocessing:data_preprocessing:20 | After Droping Duplicated values:(df.shape)
+2026-12-01 18:16:26 | INFO     | src.data_preprocessing:data_preprocessing:32 | Independent columns(X) : Index(['vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months'],
+      dtype='str')
+2026-12-01 18:16:26 | INFO     | src.data_preprocessing:data_preprocessing:33 | Target column(y) : failure_within_7_days
+2026-12-01 18:16:26 | INFO     | src.data_preprocessing:data_preprocessing:42 | Train data shape : (35000, 24) | Test data shape : (15000, 24)
+2026-12-01 18:16:26 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train data shape : (35000, 24) | Transform Test data shape : (15000, 24)
+2026-12-01 18:16:26 | INFO     | src.data_preprocessing:data_preprocessing:76 | Before Resample y_train : (35000,) | After Resample y_train: (65760,)
+2026-12-01 18:16:26 | INFO     | src.data_preprocessing:data_preprocessing:79 | The Data Preprocessing Completed Successfully.....
+2026-12-01 19:07:24 | INFO     | src.data_ingestion:data_ingestion:7 | Data Ingestion Started........
+2026-12-01 19:07:24 | INFO     | src.data_ingestion:data_ingestion:22 | Data Ingestion Completed Successfully with (50000, 30)
+2026-12-01 19:07:24 | INFO     | src.data_ingestion:data_ingestion:23 | Dataset Coulumns ... Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-01 19:07:24 | INFO     | src.data_preprocessing:data_preprocessing:15 | The Data Preprocessing Started.....
+2026-12-01 19:07:24 | INFO     | src.data_preprocessing:data_preprocessing:20 | After Droping Duplicated values:(df.shape)
+2026-12-01 19:07:24 | INFO     | src.data_preprocessing:data_preprocessing:32 | Independent columns(X) : Index(['vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months'],
+      dtype='str')
+2026-12-01 19:07:24 | INFO     | src.data_preprocessing:data_preprocessing:33 | Target column(y) : failure_within_7_days
+2026-12-01 19:07:24 | INFO     | src.data_preprocessing:data_preprocessing:42 | Train data shape : (35000, 24) | Test data shape : (15000, 24)
+2026-12-01 19:07:24 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train data shape : (35000, 24) | Transform Test data shape : (15000, 24)
+2026-12-01 19:07:25 | INFO     | src.data_preprocessing:data_preprocessing:76 | Before Resample y_train : (35000,) | After Resample y_train: (65760,)
+2026-12-01 19:07:25 | INFO     | src.data_preprocessing:data_preprocessing:79 | The Data Preprocessing Completed Successfully.....
+2026-12-01 19:08:29 | INFO     | src.model_prediction:model_prediction:5 | starting model prediction...
+2026-12-01 19:08:29 | INFO     | src.model_prediction:model_prediction:8 | Model prediction completed successfully.
+2026-12-01 19:08:29 | ERROR    | src.model_evaluate:model_evaluate:14 | Error in model_evaluate: (e)
+Traceback (most recent call last):
+  File "C:\CoalMine_Bearing_PredictionModeling\main.py", line 24, in <module>
+    main()
+  File "C:\CoalMine_Bearing_PredictionModeling\main.py", line 22, in main
+    report = model_evaluate(y_test, y_pred)
+> File "C:\CoalMine_Bearing_PredictionModeling\src\model_evaluate.py", line 6, in model_evaluate
+    logger.infor("starting model evaluation.....")
+AttributeError: 'Logger' object has no attribute 'infor'. Did you mean: 'info'?
+2026-12-01 19:09:07 | INFO     | src.data_ingestion:data_ingestion:7 | Data Ingestion Started........
+2026-12-01 19:09:07 | INFO     | src.data_ingestion:data_ingestion:22 | Data Ingestion Completed Successfully with (50000, 30)
+2026-12-01 19:09:07 | INFO     | src.data_ingestion:data_ingestion:23 | Dataset Coulumns ... Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-01 19:09:07 | INFO     | src.data_preprocessing:data_preprocessing:15 | The Data Preprocessing Started.....
+2026-12-01 19:09:07 | INFO     | src.data_preprocessing:data_preprocessing:20 | After Droping Duplicated values:(df.shape)
+2026-12-01 19:09:07 | INFO     | src.data_preprocessing:data_preprocessing:32 | Independent columns(X) : Index(['vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months'],
+      dtype='str')
+2026-12-01 19:09:07 | INFO     | src.data_preprocessing:data_preprocessing:33 | Target column(y) : failure_within_7_days
+2026-12-01 19:09:07 | INFO     | src.data_preprocessing:data_preprocessing:42 | Train data shape : (35000, 24) | Test data shape : (15000, 24)
+2026-12-01 19:09:08 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train data shape : (35000, 24) | Transform Test data shape : (15000, 24)
+2026-12-01 19:09:08 | INFO     | src.data_preprocessing:data_preprocessing:76 | Before Resample y_train : (35000,) | After Resample y_train: (65760,)
+2026-12-01 19:09:08 | INFO     | src.data_preprocessing:data_preprocessing:79 | The Data Preprocessing Completed Successfully.....
+2026-12-01 19:10:19 | INFO     | src.model_prediction:model_prediction:5 | starting model prediction...
+2026-12-01 19:10:19 | INFO     | src.model_prediction:model_prediction:8 | Model prediction completed successfully.
+2026-12-01 19:10:19 | INFO     | src.model_evaluate:model_evaluate:6 | starting model evaluation.....
+2026-12-01 19:10:19 | INFO     | src.model_evaluate:model_evaluate:9 | model evaluation completed successfully.
+2026-12-01 19:12:04 | INFO     | src.data_ingestion:data_ingestion:7 | Data Ingestion Started........
+2026-12-01 19:12:04 | INFO     | src.data_ingestion:data_ingestion:22 | Data Ingestion Completed Successfully with (50000, 30)
+2026-12-01 19:12:04 | INFO     | src.data_ingestion:data_ingestion:23 | Dataset Coulumns ... Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-01 19:12:04 | INFO     | src.data_preprocessing:data_preprocessing:15 | The Data Preprocessing Started.....
+2026-12-01 19:12:04 | INFO     | src.data_preprocessing:data_preprocessing:20 | After Droping Duplicated values:(df.shape)
+2026-12-01 19:12:04 | INFO     | src.data_preprocessing:data_preprocessing:32 | Independent columns(X) : Index(['vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months'],
+      dtype='str')
+2026-12-01 19:12:04 | INFO     | src.data_preprocessing:data_preprocessing:33 | Target column(y) : failure_within_7_days
+2026-12-01 19:12:04 | INFO     | src.data_preprocessing:data_preprocessing:42 | Train data shape : (35000, 24) | Test data shape : (15000, 24)
+2026-12-01 19:12:04 | INFO     | src.data_preprocessing:data_preprocessing:70 | Transform Train data shape : (35000, 24) | Transform Test data shape : (15000, 24)
+2026-12-01 19:12:04 | INFO     | src.data_preprocessing:data_preprocessing:76 | Before Resample y_train : (35000,) | After Resample y_train: (65760,)
+2026-12-01 19:12:04 | INFO     | src.data_preprocessing:data_preprocessing:79 | The Data Preprocessing Completed Successfully.....
+2026-12-01 19:13:09 | INFO     | src.model_prediction:model_prediction:5 | starting model prediction...
+2026-12-01 19:13:10 | INFO     | src.model_prediction:model_prediction:8 | Model prediction completed successfully.
+2026-12-01 19:13:10 | INFO     | src.model_evaluate:model_evaluate:6 | starting model evaluation.....
+2026-12-01 19:13:10 | INFO     | src.model_evaluate:model_evaluate:9 | model evaluation completed successfully.
+2026-12-01 19:13:10 | INFO     | src.model_evaluate:model_evaluate:10 | Classification Report: /n              precision    recall  f1-score   support
+
+           0       0.99      1.00      0.99     14106
+           1       0.96      0.87      0.91       894
+
+    accuracy                           0.99     15000
+   macro avg       0.97      0.93      0.95     15000
+weighted avg       0.99      0.99      0.99     15000
+
